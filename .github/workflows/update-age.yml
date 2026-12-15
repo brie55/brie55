@@ -2,7 +2,7 @@ name: Atualizar Idade
 
 on:
   schedule:
-    - cron: '0 3 * * *' # Roda todo dia às 00:00 (horário de Brasília)
+    - cron: '31 4 * * *' # Roda todo dia às 00:00 (horário de Brasília)
   workflow_dispatch: # Permite rodar manualmente para testar
 
 permissions:
